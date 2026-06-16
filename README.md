@@ -1,0 +1,1 @@
+A Telegram bot that automatically translates text from English to Persian using a third-party translation API. During the translation process, all translated sentences are stored in a database for future use and analysis. This project was built using Node.js and MySQL.
